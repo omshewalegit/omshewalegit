@@ -1,4 +1,9 @@
-The Mumbai waterfront, skill panels and project symbols are original SVG designs for this profile. The OS monogram also appears on my portfolio at https://omshewalegit.github.io/.
+Bandra–Worli Sea Link, Mumbai. Photograph by Yogesh Gaikwad on Pexels.
+https://www.pexels.com/photo/bridge-over-the-river-13074008/
+Pexels License — https://www.pexels.com/license/
+The banners combine the original bridge photograph with an AI-assisted twilight view of the same scene for the sky, skyline and water. The traffic lights follow the photographed roadway.
+
+The skill panels and project symbols are original SVG designs for this profile. The OS monogram also appears on my portfolio at https://omshewalegit.github.io/.
 
 The lettering uses Inter and Space Mono. See Inter-LICENSE.txt and space-mono-LICENSE.txt.
 The Java, JavaScript, Python, PostgreSQL, Docker, JUnit, HTML5, CSS3, Tailwind CSS, Swagger, Maven, Kubernetes, Linux and GitHub Actions marks come from Devicon (https://github.com/devicons/devicon). See Devicon-LICENSE.txt.

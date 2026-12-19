@@ -1,8 +1,8 @@
 <p align="center">
   <a href="https://omshewalegit.github.io/">
     <picture>
-      <source media="(max-width: 625px), (min-width: 768px) and (max-width: 939px)" srcset="https://raw.githubusercontent.com/omshewalegit/omshewalegit/main/assets/mumbai-mobile.svg">
-      <img src="https://raw.githubusercontent.com/omshewalegit/omshewalegit/main/assets/mumbai.svg" width="100%" alt="Om Shewale · Java Full Stack and Applied AI · Mumbai, India">
+      <source media="(max-width: 625px), (min-width: 768px) and (max-width: 939px)" srcset="https://raw.githubusercontent.com/omshewalegit/omshewalegit/main/assets/mumbai-mobile.svg?v=2">
+      <img src="https://raw.githubusercontent.com/omshewalegit/omshewalegit/main/assets/mumbai.svg?v=2" width="100%" alt="Om Shewale · Java Full Stack and Applied AI · Mumbai, India">
     </picture>
   </a>
 </p>
