@@ -6,8 +6,8 @@ The banners combine the original bridge photograph with an AI-assisted twilight 
 The skill panels and project symbols are original SVG designs for this profile. The OS monogram also appears on my portfolio at https://omshewalegit.github.io/.
 
 The lettering uses Inter and Space Mono. See Inter-LICENSE.txt and space-mono-LICENSE.txt.
-The Java, JavaScript, Python, PostgreSQL, Docker, JUnit, HTML5, CSS3, Tailwind CSS, Swagger, Maven, Kubernetes, Linux and GitHub Actions marks come from Devicon (https://github.com/devicons/devicon). See Devicon-LICENSE.txt.
+The Java, JavaScript, Python, PostgreSQL, Docker, JUnit, Swagger, Maven, Kubernetes, Linux and GitHub Actions marks come from Devicon (https://github.com/devicons/devicon). See Devicon-LICENSE.txt.
 The Qdrant mark comes from https://github.com/gilbarbara/logos/blob/main/logos/qdrant-icon.svg.
 Other technology marks come from Simple Icons (https://simpleicons.org), CC0 1.0. Some colors are adjusted for contrast.
-The illustrations for distributed systems and AI concepts are original symbols for this profile.
+The illustrations for Java Streams, Mockito, distributed systems and AI concepts are original symbols for this profile.
 Brand names and trademarks belong to their respective owners.
