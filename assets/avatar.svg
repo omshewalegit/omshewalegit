@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 512 512" role="img">
+<title>Om Shewale</title>
+<desc>The OS monogram from Om’s portfolio over a midnight blue sky.</desc>
+<defs>
+  <linearGradient id="sky" x1="0" x2="0.9" y1="0" y2="0.95">
+    <stop stop-color="#203b60"/>
+    <stop offset=".48" stop-color="#0a172a"/>
+    <stop offset="1" stop-color="#060e1a"/>
+  </linearGradient>
+  <radialGradient id="dusk" cx="1" cy=".8" r=".69">
+    <stop stop-color="#e26736" stop-opacity=".64"/>
+    <stop offset=".62" stop-color="#e67347" stop-opacity=".078"/>
+    <stop offset="1" stop-color="#e67347" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="rim" x1="0" y1="0" x2=".82" y2="1">
+    <stop stop-color="#80b8ff" stop-opacity=".38"/>
+    <stop offset=".48" stop-color="#8fbeff" stop-opacity=".06"/>
+    <stop offset="1" stop-color="#ffad70" stop-opacity=".66"/>
+  </linearGradient>
+</defs>
+<rect width="512" height="512" fill="url(#sky)"/>
+<rect width="512" height="512" fill="url(#dusk)"/>
+<circle cx="256" cy="256" r="240" stroke="url(#rim)" stroke-width="2" fill="none"/>
+<g transform="translate(71 155.2) scale(4.8)" fill="none">
+ <g transform="translate(8 1) skewX(-13)">
+  <rect x="4.2" y="4.2" width="26.5" height="31.6" rx="10.7" stroke="#f6f5f3" stroke-width="8.4"/>
+  <path d="M71 0H49C41 0 37 4 37 11.5S41 24 49 24H56C61 24 61 32 56 32H36L34 40H56C64 40 69 36 69 28S64 16 56 16H49C44 16 44 8 49 8H69Z" fill="#ff7435"/>
+ </g>
+</g>
+</svg>
