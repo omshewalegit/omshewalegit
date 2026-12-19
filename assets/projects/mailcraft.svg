@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 80 80" role="img">
+<title>MailCraft</title>
+<defs>
+ <radialGradient id="glow" cx=".15" cy="0" r="1.1">
+  <stop stop-color="#ff9d9b" stop-opacity=".19"/><stop offset="1" stop-color="#f5507e" stop-opacity=".04"/>
+ </radialGradient>
+ <linearGradient id="ink" x1=".25" x2=".64" y1="0" y2="1">
+  <stop stop-color="#ff9d9b"/><stop offset="1" stop-color="#f5507e"/>
+ </linearGradient>
+</defs>
+<rect x="1" y="1" width="78" height="78" rx="20" fill="#0b1625"/>
+<rect x="1" y="1" width="78" height="78" rx="20" fill="url(#glow)" stroke="#ff9d9b" stroke-opacity=".24" stroke-width="2"/>
+<g fill="url(#ink)" stroke-linecap="round" stroke-linejoin="round">
+<rect x="14" y="23" width="52" height="38" rx="7"/>
+<path d="M15 57l20-19h10l20 19Q64 61 59 61H21Q17 61 15 57" fill="#ffb0ac" opacity=".45"/>
+<path d="M15 29 36 45Q40 48 44 45L65 29" fill="none" stroke="#662537" stroke-width="3.8"/>
+<path d="M58 8Q60 20 71 22 60 24 58 36 56 24 45 22 56 20 58 8" fill="#ffc3b3" stroke="#192234" stroke-width="2"/>
+</g>
+</svg>

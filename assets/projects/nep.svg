@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 80 80" role="img">
+<title>NEP Generate</title>
+<defs>
+ <radialGradient id="glow" cx=".15" cy="0" r="1.1">
+  <stop stop-color="#89dfff" stop-opacity=".19"/><stop offset="1" stop-color="#418efa" stop-opacity=".04"/>
+ </radialGradient>
+ <linearGradient id="ink" x1=".25" x2=".64" y1="0" y2="1">
+  <stop stop-color="#89dfff"/><stop offset="1" stop-color="#418efa"/>
+ </linearGradient>
+</defs>
+<rect x="1" y="1" width="78" height="78" rx="20" fill="#0b1625"/>
+<rect x="1" y="1" width="78" height="78" rx="20" fill="url(#glow)" stroke="#89dfff" stroke-opacity=".24" stroke-width="2"/>
+<g fill="url(#ink)" stroke-linecap="round" stroke-linejoin="round">
+<rect x="16" y="21" width="48" height="42" rx="6" fill="url(#ink)"/>
+<path d="M17 33H63M28 16v10m24-10v10" stroke="#0d2a50" stroke-width="4"/>
+<path d="M28 15v10m24-10v10" fill="none" stroke="#b5eaff" stroke-width="5"/>
+<path fill="#12325b" d="M24 40h8v6h-8zM36 40h8v6h-8zM24 51h8v6h-8zM36 51h8v6h-8z"/>
+<path d="M48 40h8v17h-8z" fill="#e2f6ff"/>
+</g>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 80 80" role="img">
+<title>LexGuard</title>
+<defs>
+ <radialGradient id="glow" cx=".15" cy="0" r="1.1">
+  <stop stop-color="#cfbfff" stop-opacity=".19"/><stop offset="1" stop-color="#9373fd" stop-opacity=".04"/>
+ </radialGradient>
+ <linearGradient id="ink" x1=".25" x2=".64" y1="0" y2="1">
+  <stop stop-color="#cfbfff"/><stop offset="1" stop-color="#9373fd"/>
+ </linearGradient>
+</defs>
+<rect x="1" y="1" width="78" height="78" rx="20" fill="#0b1625"/>
+<rect x="1" y="1" width="78" height="78" rx="20" fill="url(#glow)" stroke="#cfbfff" stroke-opacity=".24" stroke-width="2"/>
+<g fill="url(#ink)" stroke-linecap="round" stroke-linejoin="round">
+<path fill="none" stroke="#b69aff" stroke-width="4" d="M40 18V60M28 61h24M17 27H63"/>
+<circle cx="40" cy="25" r="5.7" fill="#e6d9ff"/>
+<path fill="none" stroke="#c1a9ff" stroke-width="3" d="M13 44 22 27 31 44M49 44l9-17 9 17"/>
+<path d="M10 43h24a12 10 0 0 1-24 0M46 43h24a12 10 0 0 1-24 0"/>
+</g>
+</svg>

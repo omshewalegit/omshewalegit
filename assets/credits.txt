@@ -1,6 +1,6 @@
-The Mumbai waterfront and the Gatekeeper diagram are original SVG illustrations for this profile. The OS monogram also appears on my portfolio at https://omshewalegit.github.io/.
+The Mumbai waterfront, skill panels and project symbols are original SVG designs for this profile. The OS monogram also appears on my portfolio at https://omshewalegit.github.io/.
 
 The lettering uses Inter and Space Mono. See Inter-LICENSE.txt and space-mono-LICENSE.txt.
-The Java mark comes from Devicon (https://github.com/devicons/devicon). See Devicon-LICENSE.txt.
-The other technology marks come from Simple Icons (https://simpleicons.org), CC0 1.0.
+The Java, JavaScript, Python, PostgreSQL and Docker marks come from Devicon (https://github.com/devicons/devicon). See Devicon-LICENSE.txt.
+Other technology marks come from Simple Icons (https://simpleicons.org), CC0 1.0. The API gateway and microservices symbols are original illustrations.
 Brand names and trademarks belong to their respective owners.

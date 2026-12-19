@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 80 80" role="img">
+<title>ResuMint</title>
+<defs>
+ <radialGradient id="glow" cx=".15" cy="0" r="1.1">
+  <stop stop-color="#70f5ce" stop-opacity=".19"/><stop offset="1" stop-color="#19ba97" stop-opacity=".04"/>
+ </radialGradient>
+ <linearGradient id="ink" x1=".25" x2=".64" y1="0" y2="1">
+  <stop stop-color="#70f5ce"/><stop offset="1" stop-color="#19ba97"/>
+ </linearGradient>
+</defs>
+<rect x="1" y="1" width="78" height="78" rx="20" fill="#0b1625"/>
+<rect x="1" y="1" width="78" height="78" rx="20" fill="url(#glow)" stroke="#70f5ce" stroke-opacity=".24" stroke-width="2"/>
+<g fill="url(#ink)" stroke-linecap="round" stroke-linejoin="round">
+<path fill="#50e3b3" opacity=".44" d="M19 26h30v35H19q-4 0-4-4V30q0-4 4-4Z" transform="rotate(-12 32 43)"/>
+<path d="M29 15h21l11 11v29q0 4-4 4H29q-4 0-4-4V19q0-4 4-4Z"/>
+<path fill="#075447" opacity=".45" d="M49 15v8q0 4 4 4h8Z"/>
+<path fill="none" stroke="#103b39" stroke-width="3.6" d="M34 28h7m-7 9h18m-18 9h11"/>
+<path fill="#b5ffdf" stroke="#102333" stroke-width="2.4" d="M58 42q2 12 13 14-11 2-13 14-2-12-13-14 11-2 13-14"/>
+</g>
+</svg>
