@@ -9,7 +9,7 @@
 
 <p align="center">
   <a href="https://omshewalegit.github.io/"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
-  <a href="https://omshewalegit.github.io/Om_Shewale_Resume.pdf">Résumé</a> &nbsp;·&nbsp;
+  <a href="https://omshewalegit.github.io/Om_Shewale_Resume.pdf">Resume</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/om-shewale-041a1931a/">LinkedIn</a> &nbsp;·&nbsp;
   <a href="mailto:shewaleom2@gmail.com">Email</a>
 </p>
