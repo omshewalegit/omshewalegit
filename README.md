@@ -16,13 +16,9 @@
 
 I'm Om, a final-year engineering student at VJTI Mumbai with a minor in Artificial Intelligence and Machine Learning. I specialize in Java Backend & Full-Stack Development, with a strong interest in distributed systems and applied AI.
 
-I build backend services and web applications using Java, Spring Boot, React and Python. My work ranges from designing multi-tenant microservices and event-driven architectures with Kafka and Redis to developing AI-powered applications using Spring AI, RAG and multi-agent orchestration.
+I build backend services and web applications using Java, Spring Boot, React, and Python. My work ranges from designing multi-tenant microservices and event-driven architectures with Kafka and Redis to developing AI-powered applications using Spring AI, RAG, and multi-agent orchestration.
 
-I'm particularly drawn to the engineering challenges behind scalability, reliability and system design.I'm Om, a final-year engineering student at VJTI Mumbai with a minor in Artificial Intelligence and Machine Learning. I specialize in Java Backend & Full-Stack Development, with a strong interest in distributed systems and applied AI.
-
-I build backend services and web applications using Java, Spring Boot, React and Python. My work ranges from designing multi-tenant microservices and event-driven architectures with Kafka and Redis to developing AI-powered applications using Spring AI, RAG and multi-agent orchestration.
-
-I'm particularly drawn to the engineering challenges behind scalability, reliability and system design.
+I'm particularly drawn to the engineering challenges behind scalability, reliability, and system design.
 
 ## Tech stack & skills
 
